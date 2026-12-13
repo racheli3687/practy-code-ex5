@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="myProject5/myProject5.api.csproj" />
+  <Project Path="service/service.csproj" />
+</Solution>
