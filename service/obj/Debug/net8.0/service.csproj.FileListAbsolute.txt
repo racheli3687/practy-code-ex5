@@ -1,0 +1,12 @@
+C:\Users\user1\Documents\תכנות\שנה ב\פרקטי קוד\myProject5\service\bin\Debug\net8.0\service.deps.json
+C:\Users\user1\Documents\תכנות\שנה ב\פרקטי קוד\myProject5\service\bin\Debug\net8.0\service.dll
+C:\Users\user1\Documents\תכנות\שנה ב\פרקטי קוד\myProject5\service\bin\Debug\net8.0\service.pdb
+C:\Users\user1\Documents\תכנות\שנה ב\פרקטי קוד\myProject5\service\obj\Debug\net8.0\service.csproj.AssemblyReference.cache
+C:\Users\user1\Documents\תכנות\שנה ב\פרקטי קוד\myProject5\service\obj\Debug\net8.0\service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Documents\תכנות\שנה ב\פרקטי קוד\myProject5\service\obj\Debug\net8.0\service.AssemblyInfoInputs.cache
+C:\Users\user1\Documents\תכנות\שנה ב\פרקטי קוד\myProject5\service\obj\Debug\net8.0\service.AssemblyInfo.cs
+C:\Users\user1\Documents\תכנות\שנה ב\פרקטי קוד\myProject5\service\obj\Debug\net8.0\service.csproj.CoreCompileInputs.cache
+C:\Users\user1\Documents\תכנות\שנה ב\פרקטי קוד\myProject5\service\obj\Debug\net8.0\service.dll
+C:\Users\user1\Documents\תכנות\שנה ב\פרקטי קוד\myProject5\service\obj\Debug\net8.0\refint\service.dll
+C:\Users\user1\Documents\תכנות\שנה ב\פרקטי קוד\myProject5\service\obj\Debug\net8.0\service.pdb
+C:\Users\user1\Documents\תכנות\שנה ב\פרקטי קוד\myProject5\service\obj\Debug\net8.0\ref\service.dll
